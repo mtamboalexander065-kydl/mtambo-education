@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mtambo Education | Free MSCE and JCE notes and videos</title>
+<meta name="description" content="Mtambo Education: free MSCE and JCE study notes you can read or listen to, plus new lesson videos on YouTube, TikTok and Facebook.">
+<meta property="og:title" content="Mtambo Education">
+<meta property="og:description" content="Free MSCE and JCE notes you can read or listen to, plus the latest lesson videos.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#14142b">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"EducationalOrganization","name":"Mtambo Education","description":"MSCE and JCE study notes and lesson videos"}</script>
+<style>
+:root{--ink:#14142b;--paper:#fff9ec;--green:#1f9d55;--red:#d7263d;--sun:#ffc233;--card:#fff;--line:#e7dfc9;--muted:#5a5a75}
+@media(prefers-color-scheme:dark){:root{--ink:#fff9ec;--paper:#14142b;--card:#1f1f3d;--line:#33335a;--muted:#b4b4cf}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 "Atkinson Hyperlegible",system-ui,sans-serif;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}
+h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.1;margin:0}
+a{color:inherit}
+.wrap{max-width:960px;margin:0 auto;padding:0 18px}
+.stripe{height:10px;background:linear-gradient(90deg,#111 0 33%,var(--red) 33% 66%,var(--green) 66%)}
+nav{display:flex;gap:6px;flex-wrap:wrap;padding:12px 0;font-weight:700}
+nav a{text-decoration:none;padding:6px 12px;border-radius:99px}
+nav a:hover,nav a:focus-visible{background:var(--sun);color:#14142b}
+.hero{padding:30px 0 34px}
+.hero h1{font-size:clamp(2.6rem,11vw,5.4rem);font-weight:800;letter-spacing:-.02em}
+.hero h1 span{display:inline-block;background:var(--sun);color:#14142b;padding:0 .15em;transform:rotate(-2deg)}
+.hero p{max-width:34ch;font-size:1.2rem;color:var(--muted);margin:14px 0 22px}
+.btns{display:flex;gap:10px;flex-wrap:wrap}
+.btn{border:0;cursor:pointer;font:700 1rem "Atkinson Hyperlegible",sans-serif;padding:12px 18px;border-radius:12px;text-decoration:none;color:#fff;display:inline-block}
+.btn:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+.yt{background:var(--red)}.tt{background:#14142b;color:#fff}.fb{background:#1b6fd6}.go{background:var(--green)}.ghost{background:transparent;color:var(--ink);border:2px solid var(--ink)}
+section{padding:30px 0;border-top:2px dashed var(--line)}
+section h2{font-size:clamp(1.8rem,6vw,2.6rem);margin-bottom:6px}
+.sub{color:var(--muted);margin:0 0 16px}
+.frame{position:relative;aspect-ratio:16/9;border-radius:14px;overflow:hidden;background:#000}
+.frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.social{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));margin-top:18px}
+.box{background:var(--card);border:2px solid var(--line);border-radius:14px;padding:12px;min-height:120px;overflow:hidden}
+.box h3{font-size:1.2rem;margin-bottom:8px}
+.books{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}
+.book{position:relative;text-align:left;background:var(--card);color:var(--ink);border:2px solid var(--line);border-left:16px solid var(--c);border-radius:6px 14px 14px 6px;padding:14px 12px;min-height:170px;display:flex;flex-direction:column;justify-content:space-between;cursor:pointer;font:inherit}
+.book b{font:800 1.15rem "Bricolage Grotesque",sans-serif;line-height:1.15}
+.book small{font-weight:700;color:var(--c);filter:brightness(.85)}
+.book i{font-style:normal;font-size:.9rem;color:var(--muted)}
+.book.prem{border-top:6px solid var(--sun)}
+.adm{display:flex;gap:6px;margin-top:8px}
+.del,.tog{border-radius:8px;padding:3px 9px;font:700 .8rem sans-serif;cursor:pointer}
+.del{background:var(--red);color:#fff}.tog{background:var(--sun);color:#14142b}
+.chk{display:flex;align-items:center;gap:8px;margin:0 0 12px;font-weight:700}.chk input{width:auto;margin:0}
+.codeRow{display:flex;justify-content:space-between;gap:8px;align-items:center;flex-wrap:wrap;padding:6px 0;border-bottom:1px solid var(--line);font-size:.95rem}.codeRow .btn{padding:4px 10px;font-size:.85rem}
+.filter{margin-bottom:14px}
+input,textarea,select{width:100%;font:inherit;padding:11px 12px;border-radius:10px;border:2px solid var(--line);background:var(--card);color:var(--ink);margin:0 0 10px}
+textarea{min-height:180px}
+.row{display:flex;gap:8px;flex-wrap:wrap}.row input{flex:1 1 220px;margin:0}
+.msg{min-height:1.4em;font-weight:700}
+dialog{width:min(640px,94vw);max-height:90vh;border:0;border-radius:16px;padding:0;background:var(--paper);color:var(--ink)}
+dialog::backdrop{background:rgba(20,20,43,.7)}
+.dlg{padding:18px;overflow:auto;max-height:90vh}
+.read{white-space:pre-wrap;font-size:1.1rem;line-height:1.75}
+.ctrl{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:12px 0;position:sticky;top:0;background:var(--paper);padding:8px 0}
+.ctrl select{width:auto;margin:0}
+#admin{background:var(--card);border:3px solid var(--sun);border-radius:16px;padding:16px;margin:20px 0}
+footer{padding:26px 0 40px;color:var(--muted);font-size:.95rem}
+footer button{background:none;border:0;color:inherit;text-decoration:underline;cursor:pointer;font:inherit}
+.hide{display:none!important}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="stripe"></div>
+<div class="wrap">
+<nav aria-label="Main"><a href="#videos">Videos</a><a href="#notes">Notes</a><a href="#join">Join</a><a href="#follow">Follow</a></nav>
+
+<header class="hero">
+<h1>Mtambo <span>Education</span></h1>
+<p>Free MSCE and JCE notes you can read or listen to, and new lesson videos every week.</p>
+<div class="btns" id="heroBtns"></div>
+</header>
+
+<div id="admin" class="hide">
+<h2>Admin panel</h2>
+<p class="sub">Add a note. It appears as a book for everyone.</p>
+<input id="nSubject" placeholder="Subject (for example Chemistry)" maxlength="40">
+<input id="nTitle" placeholder="Note title (for example Alkenes)" maxlength="100">
+<textarea id="nBody" placeholder="Write or paste the note here"></textarea>
+<label class="chk"><input type="checkbox" id="nPremium"> Premium note (locked until a student has an access code)</label>
+<div class="btns"><button class="btn go" id="saveNote">Publish note</button><button class="btn ghost" id="showSubs">View signed-up emails</button><button class="btn ghost" id="logout">Log out</button></div>
+<p class="msg" id="adminMsg" role="status"></p>
+<pre id="subsList" class="hide read" style="font-size:.9rem"></pre>
+<h3 style="margin-top:22px">Premium access codes</h3>
+<p class="sub">After a student pays by mobile money, make a code and send it to them.</p>
+<div class="row"><input id="cLabel" placeholder="Student name or phone" maxlength="60"><input id="cDays" type="number" min="1" value="30" aria-label="Days valid" style="flex:0 1 90px"><button class="btn go" id="makeCode">Make code</button></div>
+<p class="msg" id="codeMsg" role="status"></p>
+<div id="codesList"></div>
+</div>
+
+<section id="videos">
+<h2>Latest videos</h2>
+<p class="sub">New uploads from the Mtambo Education YouTube channel appear here by themselves.</p>
+<div class="frame" id="ytFrame"><p style="color:#fff;padding:20px">Add your YouTube channel ID in the settings at the top of the code.</p></div>
+</section>
+
+<section id="notes">
+<h2>Notes library</h2>
+<p class="sub">Tap a book to read it or have it read aloud.</p>
+<select class="filter" id="subjectFilter" aria-label="Filter by subject"><option value="">All subjects</option></select>
+<div class="books" id="books"><p>Loading notes…</p></div>
+<div class="box" id="unlockBox" style="margin-top:18px">
+<h3>Premium notes</h3>
+<p class="sub" id="payInfo"></p>
+<div class="row"><input id="codeIn" placeholder="Enter your access code" autocapitalize="characters" autocomplete="off" aria-label="Access code"><button class="btn go" id="unlockBtn">Unlock</button></div>
+<p class="msg" id="unlockMsg" role="status"></p>
+</div>
+</section>
+
+<section id="follow">
+<h2>Follow Mtambo Education</h2>
+<p class="sub">Newest posts from TikTok and Facebook, updated automatically.</p>
+<div class="social">
+<div class="box"><h3>TikTok</h3><div id="ttBox">Add your TikTok username in the settings.</div></div>
+<div class="box"><h3>Facebook</h3><div id="fbBox">Add your Facebook page link in the settings.</div></div>
+</div>
+</section>
+
+<section id="join">
+<h2>Join the class</h2>
+<p class="sub">Leave your email to hear when new notes and videos are added.</p>
+<form id="joinForm" class="row" novalidate>
+<input type="email" id="joinEmail" placeholder="you@example.com" autocomplete="email" aria-label="Email address" required>
+<button class="btn go" type="submit">Sign me up</button>
+</form>
+<p class="msg" id="joinMsg" role="status"></p>
+</section>
+
+<footer>© <span id="yr"></span> Mtambo Education · <button id="adminOpen">Admin</button></footer>
+</div>
+
+<dialog id="reader"><div class="dlg">
+<div class="btns" style="justify-content:space-between;align-items:center"><small id="rSubject" style="font-weight:700"></small><button class="btn ghost" id="rClose">Close</button></div>
+<h2 id="rTitle" style="margin-top:6px"></h2>
+<div class="ctrl">
+<button class="btn go" id="play">▶ Listen</button><button class="btn ghost" id="pause">Pause</button><button class="btn ghost" id="stop">Stop</button>
+<select id="speed" aria-label="Speed"><option value="0.8">Slow</option><option value="1" selected>Normal</option><option value="1.25">Fast</option></select>
+</div>
+<div class="read" id="rBody"></div>
+</div></dialog>
+
+<dialog id="loginDlg"><div class="dlg">
+<h2>Admin login</h2>
+<p class="sub">Only the site owner can sign in.</p>
+<input type="email" id="aEmail" placeholder="Admin email" autocomplete="username">
+<input type="password" id="aPass" placeholder="Password" autocomplete="current-password">
+<div class="btns"><button class="btn go" id="doLogin">Log in</button><button class="btn ghost" id="loginClose">Cancel</button></div>
+<p class="msg" id="loginMsg" role="alert"></p>
+</div></dialog>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script>
+/* ===== SETTINGS: fill these in ===== */
+const CFG = {
+  SUPABASE_URL: "",        // from Supabase > Project Settings > API
+  SUPABASE_KEY: "",        // the "anon public" key (safe to put here)
+  YT_CHANNEL_ID: "",       // starts with UC, from YouTube Studio > Settings > Channel > Advanced
+  TIKTOK_USER: "",         // username without the @
+  FB_PAGE_URL: "",         // full link, e.g. https://www.facebook.com/yourpage
+  PRICE_TEXT: "",          // e.g. "MK3,000 per month"
+  AIRTEL_NUMBER: "",       // number students pay to on Airtel Money
+  MPAMBA_NUMBER: "0890188316",       // number students pay to on TNM Mpamba
+  WHATSAPP: "265890188316"             // your WhatsApp number with country code, e.g. 265999123456
+};
+/* ==================================== */
+const $ = id => document.getElementById(id);
+const PAL = ["#1f9d55","#d7263d","#e59a00","#1b6fd6","#8a3ffc","#e0457b","#0e8a8a"];
+const colorFor = s => { let h = 0; for (const ch of s) h = (h * 31 + ch.charCodeAt(0)) >>> 0; return PAL[h % PAL.length]; };
+$("yr").textContent = new Date().getFullYear();
+
+/* Social links + embeds */
+const ytUrl = CFG.YT_CHANNEL_ID && "https://www.youtube.com/channel/" + CFG.YT_CHANNEL_ID;
+const ttUrl = CFG.TIKTOK_USER && "https://www.tiktok.com/@" + CFG.TIKTOK_USER;
+[[ytUrl,"yt","YouTube"],[ttUrl,"tt","TikTok"],[CFG.FB_PAGE_URL,"fb","Facebook"]].forEach(([u,c,n]) => {
+  if (!u) return;
+  const a = document.createElement("a"); a.className = "btn " + c; a.href = u; a.target = "_blank"; a.rel = "noopener"; a.textContent = n;
+  $("heroBtns").appendChild(a);
+});
+if (CFG.YT_CHANNEL_ID.startsWith("UC")) {
+  // "UU" playlist = every upload, newest first, updates by itself
+  $("ytFrame").innerHTML = '<iframe loading="lazy" title="Latest Mtambo Education videos" allowfullscreen allow="accelerometer; encrypted-media; picture-in-picture" src="https://www.youtube-nocookie.com/embed/videoseries?list=UU' + CFG.YT_CHANNEL_ID.slice(2) + '"></iframe>';
+}
+if (CFG.TIKTOK_USER) {
+  $("ttBox").innerHTML = '<blockquote class="tiktok-embed" cite="' + ttUrl + '" data-unique-id="' + CFG.TIKTOK_USER + '" data-embed-type="creator" style="max-width:780px;min-width:288px"><section><a target="_blank" rel="noopener" href="' + ttUrl + '">@' + CFG.TIKTOK_USER + '</a></section></blockquote>';
+  const s = document.createElement("script"); s.src = "https://www.tiktok.com/embed.js"; s.async = true; document.body.appendChild(s);
+}
+if (CFG.FB_PAGE_URL) {
+  $("fbBox").innerHTML = '<iframe loading="lazy" title="Mtambo Education on Facebook" style="border:0;width:100%;height:500px" src="https://www.facebook.com/plugins/page.php?href=' + encodeURIComponent(CFG.FB_PAGE_URL) + '&tabs=timeline&width=340&height=500&small_header=true&adapt_container_width=true&hide_cover=false"></iframe>';
+}
+
+/* Database */
+const db = (CFG.SUPABASE_URL && CFG.SUPABASE_KEY && window.supabase) ? supabase.createClient(CFG.SUPABASE_URL, CFG.SUPABASE_KEY) : null;
+let notes = [], isAdmin = false, current = null;
+(function () {
+  const p = [];
+  if (CFG.PRICE_TEXT) p.push("Premium access costs " + CFG.PRICE_TEXT + ".");
+  if (CFG.AIRTEL_NUMBER) p.push("Pay with Airtel Money to " + CFG.AIRTEL_NUMBER + ".");
+  if (CFG.MPAMBA_NUMBER) p.push("Pay with TNM Mpamba to " + CFG.MPAMBA_NUMBER + ".");
+  p.push("Then send your name and payment message" + (CFG.WHATSAPP ? " on WhatsApp" : "") + " to get your access code.");
+  const el = $("payInfo"); el.textContent = p.join(" ");
+  if (CFG.WHATSAPP) { const a = document.createElement("a"); a.href = "https://wa.me/" + CFG.WHATSAPP.replace(/\D/g, ""); a.target = "_blank"; a.rel = "noopener"; a.textContent = " Open WhatsApp"; a.style.fontWeight = "700"; el.appendChild(a); }
+})();
+const savedCode = () => { try { return localStorage.getItem("mtb_code") || ""; } catch (e) { return ""; } };
+async function applyCode(code) {
+  code = code || savedCode(); if (!code || isAdmin) return;
+  const { data: ok } = await db.rpc("code_valid", { p_code: code });
+  if (!ok) { try { localStorage.removeItem("mtb_code"); } catch (e) {} return; }
+  const { data } = await db.rpc("get_premium_notes", { p_code: code });
+  if (data) { const m = new Map(data.map(n => [n.id, n])); notes = notes.map(n => m.get(n.id) || n); }
+}
+
+async function loadNotes() {
+  if (!db) { $("books").innerHTML = "<p>Connect the database in the settings to show notes.</p>"; return; }
+  const { data, error } = await db.from(isAdmin ? "notes" : "notes_public").select("*").order("created_at", { ascending: false });
+  if (error) { $("books").innerHTML = "<p>Could not load notes. Check your connection and reload.</p>"; return; }
+  notes = data; await applyCode(); renderBooks();
+}
+function renderBooks() {
+  const f = $("subjectFilter"), keep = f.value;
+  const subs = [...new Set(notes.map(n => n.subject))].sort();
+  f.innerHTML = '<option value="">All subjects</option>' + subs.map(s => '<option>' + s.replace(/[<>&"]/g, "") + '</option>').join("");
+  f.value = subs.includes(keep) ? keep : "";
+  const list = notes.filter(n => !f.value || n.subject === f.value);
+  const box = $("books"); box.innerHTML = "";
+  if (!list.length) { box.innerHTML = "<p>No notes yet. Check back soon.</p>"; return; }
+  list.forEach(n => {
+    const b = document.createElement("button"); b.className = "book"; b.style.setProperty("--c", colorFor(n.subject));
+    const sm = document.createElement("small"); sm.textContent = n.subject;
+    const t = document.createElement("b"); t.textContent = n.title;
+    const locked = n.is_premium && !n.body;
+    const i = document.createElement("i"); i.textContent = !n.is_premium ? "Free: read and listen" : locked ? "🔒 Premium: tap to unlock" : "★ Premium: unlocked";
+    if (n.is_premium) b.classList.add("prem");
+    b.append(sm, t, i); b.onclick = () => openNote(n);
+    if (isAdmin) {
+      const bar = document.createElement("div"); bar.className = "adm";
+      const tg = document.createElement("span"); tg.className = "tog"; tg.setAttribute("role", "button"); tg.textContent = n.is_premium ? "Make free" : "Make premium";
+      tg.onclick = async e => { e.stopPropagation(); const { error } = await db.from("notes").update({ is_premium: !n.is_premium }).eq("id", n.id); if (error) alert("Could not change."); else loadNotes(); };
+      const d = document.createElement("span"); d.className = "del"; d.textContent = "Delete"; d.setAttribute("role", "button");
+      d.onclick = async e => { e.stopPropagation(); if (!confirm("Delete this note?")) return; const { error } = await db.from("notes").delete().eq("id", n.id); if (error) alert("Could not delete."); else loadNotes(); };
+      bar.append(tg, d); b.appendChild(bar);
+    }
+    box.appendChild(b);
+  });
+}
+$("subjectFilter").onchange = renderBooks;
+
+/* Reader + read aloud (free, built into the browser) */
+function openNote(n) {
+  if (n.is_premium && !n.body) { $("unlockMsg").textContent = "That note is premium. Enter your access code to open it."; $("unlockBox").scrollIntoView(); $("codeIn").focus(); return; }
+  current = n; $("rSubject").textContent = n.subject; $("rTitle").textContent = n.title; $("rBody").textContent = n.body;
+  $("reader").showModal();
+}
+function speak() {
+  if (!("speechSynthesis" in window)) { alert("Read aloud is not supported on this browser."); return; }
+  speechSynthesis.cancel();
+  const text = current.title + ". " + current.body;
+  const chunks = text.match(/[^.!?\n]+[.!?\n]*/g) || [text];   // short pieces so long notes do not cut off
+  chunks.forEach(c => { if (!c.trim()) return; const u = new SpeechSynthesisUtterance(c.trim()); u.rate = parseFloat($("speed").value); speechSynthesis.speak(u); });
+}
+$("play").onclick = () => { if (speechSynthesis.paused) speechSynthesis.resume(); else speak(); };
+$("pause").onclick = () => speechSynthesis.pause();
+$("stop").onclick = () => speechSynthesis.cancel();
+$("rClose").onclick = () => $("reader").close();
+$("reader").addEventListener("close", () => speechSynthesis.cancel());
+
+$("unlockBtn").onclick = async () => {
+  const code = $("codeIn").value.trim().toUpperCase(), m = $("unlockMsg");
+  if (!code) { m.textContent = "Enter your access code."; return; }
+  if (!db) { m.textContent = "Not connected yet."; return; }
+  const { data: ok } = await db.rpc("code_valid", { p_code: code });
+  if (!ok) { m.textContent = "That code is not valid or has expired."; return; }
+  try { localStorage.setItem("mtb_code", code); } catch (e) {}
+  await applyCode(code); renderBooks(); $("codeIn").value = ""; m.textContent = "Premium unlocked on this phone.";
+};
+
+/* Email sign-up */
+$("joinForm").onsubmit = async e => {
+  e.preventDefault();
+  const email = $("joinEmail").value.trim().toLowerCase(), m = $("joinMsg");
+  if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) { m.textContent = "Enter a valid email address."; return; }
+  if (!db) { m.textContent = "Sign-up is not connected yet."; return; }
+  const { error } = await db.from("subscribers").insert({ email });
+  m.textContent = (!error || error.code === "23505") ? "You are in. Thank you!" : "Could not sign you up. Try again.";
+  if (!error) $("joinEmail").value = "";
+};
+
+/* Admin (real login handled by Supabase, not a password stored in this page) */
+function setAdmin(on) { isAdmin = on; $("admin").classList.toggle("hide", !on); $("adminOpen").textContent = on ? "Admin panel" : "Admin"; loadNotes(); if (on) loadCodes(); }
+$("adminOpen").onclick = () => isAdmin ? $("admin").scrollIntoView() : $("loginDlg").showModal();
+$("loginClose").onclick = () => $("loginDlg").close();
+$("doLogin").onclick = async () => {
+  if (!db) { $("loginMsg").textContent = "Database is not connected yet."; return; }
+  const { error } = await db.auth.signInWithPassword({ email: $("aEmail").value.trim(), password: $("aPass").value });
+  if (error) { $("loginMsg").textContent = "Wrong email or password."; return; }
+  $("aPass").value = ""; $("loginMsg").textContent = ""; $("loginDlg").close(); setAdmin(true); $("admin").scrollIntoView();
+};
+$("logout").onclick = async () => { await db.auth.signOut(); setAdmin(false); $("subsList").classList.add("hide"); };
+$("saveNote").onclick = async () => {
+  const subject = $("nSubject").value.trim(), title = $("nTitle").value.trim(), body = $("nBody").value.trim(), m = $("adminMsg");
+  if (!subject || !title || !body) { m.textContent = "Fill in subject, title and note."; return; }
+  const premium = $("nPremium").checked;
+  const { error } = await db.from("notes").insert({ subject, title, body, is_premium: premium });
+  if (error) { m.textContent = "Could not publish. Log in again and retry."; return; }
+  m.textContent = premium ? "Published as premium." : "Published as free."; $("nTitle").value = ""; $("nBody").value = ""; loadNotes();
+};
+$("showSubs").onclick = async () => {
+  const { data, error } = await db.from("subscribers").select("email,created_at").order("created_at", { ascending: false });
+  const p = $("subsList"); p.classList.remove("hide");
+  p.textContent = error ? "Could not load emails." : (data.length + " signed up\n\n" + data.map(r => r.email).join("\n"));
+};
+
+const ALPHA = "ABCDEFGHJKMNPQRSTUVWXYZ23456789";
+function newCode() { const a = new Uint32Array(8); crypto.getRandomValues(a); return "MTB-" + [...a].map(x => ALPHA[x % ALPHA.length]).join(""); }
+async function loadCodes() {
+  const box = $("codesList"); box.innerHTML = "";
+  const { data, error } = await db.from("premium_codes").select("*").order("created_at", { ascending: false });
+  if (error) { box.textContent = "Could not load codes."; return; }
+  if (!data.length) { box.textContent = "No codes yet."; return; }
+  data.forEach(c => {
+    const d = document.createElement("div"); d.className = "codeRow";
+    const exp = new Date(c.expires_at), sp = document.createElement("span");
+    sp.textContent = c.code + ", " + (c.label || "no name") + ", " + (exp > new Date() ? "valid until " + exp.toLocaleDateString() : "expired");
+    const r = document.createElement("button"); r.className = "btn ghost"; r.textContent = "Revoke";
+    r.onclick = async () => { if (!confirm("Revoke this code?")) return; await db.from("premium_codes").delete().eq("id", c.id); loadCodes(); };
+    d.append(sp, r); box.appendChild(d);
+  });
+}
+$("makeCode").onclick = async () => {
+  const days = Math.max(1, parseInt($("cDays").value, 10) || 30), code = newCode(), m = $("codeMsg");
+  const { error } = await db.from("premium_codes").insert({ code, label: $("cLabel").value.trim(), expires_at: new Date(Date.now() + days * 864e5).toISOString() });
+  if (error) { m.textContent = "Could not make the code."; return; }
+  m.textContent = "New code: " + code + " (valid " + days + " days). Send it to the student."; $("cLabel").value = ""; loadCodes();
+};
+
+(async () => {
+  if (db) { const { data } = await db.auth.getSession(); if (data.session) { setAdmin(true); return; } }
+  loadNotes();
+})();
+</script>
+</body>
+</html>
